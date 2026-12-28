@@ -14,6 +14,8 @@ Download **XORnado** from the [Releases](../../releases) page and run it. On Win
 
 The first time you start it, Windows may say it protected your PC, because the program is not signed: choose **More info**, then **Run anyway**.
 
+There is also a **beta for Mac** (macOS 13.3 or newer), one file for Apple Silicon and one for Intel. Open the file and drag XORnado into Applications. The program isn’t signed, so macOS blocks it the first time: try to open it, then go to **System Settings > Privacy & Security**, click **Open Anyway** and enter your password.
+
 A short introduction plays the first time you open it.
 
 ## What it does
@@ -26,7 +28,7 @@ A short introduction plays the first time you open it.
 
 ## What was tested
 
-The timings were worked out for the English releases and checked on real consoles: LeafGreen and FireRed on a Nintendo Switch, and LeafGreen on a Nintendo Switch 2. Not every target and area was played on a console. Finding a SID from a video clip was tested with LeafGreen on a Nintendo Switch 2 and FireRed on a Nintendo Switch. On twenty new clips, ten from each, the app’s count was exact 17 times and one frame off three times, so it also shows the two SIDs next to it. LeafGreen clips from a Nintendo Switch, FireRed clips from a Nintendo Switch 2 and videos of the screen filmed with a phone haven’t been tested. Expect to need many tries for any single target: the last press has to land within a sixtieth of a second.
+The timings were worked out for the English releases and checked on real consoles: LeafGreen and FireRed on a Nintendo Switch, and LeafGreen on a Nintendo Switch 2. Not every target and area was played on a console. Finding a SID from a video clip was tested with LeafGreen on a Nintendo Switch 2 and FireRed on a Nintendo Switch. On twenty new clips, ten from each, the app’s count was exact 17 times and one frame off three times, so it also shows the two SIDs next to it. LeafGreen clips from a Nintendo Switch, FireRed clips from a Nintendo Switch 2 and videos of the screen filmed with a phone haven’t been tested. The Mac beta passed automatic checks on Macs, but it hasn’t been used for a full run yet. Expect to need many tries for any single target: the last press has to land within a sixtieth of a second.
 
 ## Seed lists
 
