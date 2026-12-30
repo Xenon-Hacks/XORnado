@@ -6,7 +6,7 @@ An all-in-one RNG tool for **Pokémon FireRed and LeafGreen**: on Nintendo Switc
 
 Tell it the Pokémon you want: its nature, its IVs, shiny or not. XORnado finds the moments to press, counts you in to each press with a countdown, and corrects its timer from what you actually got when a try misses.
 
-Version 1.0.0
+Version 1.0.1
 
 ## Using it
 
