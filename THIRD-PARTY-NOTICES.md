@@ -32,6 +32,10 @@ SOFTWARE.
 
 The files in `seeds` follow the column layout and the binary layout that Ten Lines uses for its Switch seed lists, so that they can be compared with them directly. No code or data from Ten Lines is included.
 
+## Libraries in the Linux version
+
+The Linux file also carries the system libraries it needs, such as WebKitGTK, GTK and GStreamer, taken unchanged from Ubuntu 22.04. Each keeps its own license. Their license texts are inside the file, in `usr/share/doc`.
+
 ## The games
 
 XORnado contains no code from the games. It does hold facts about them that a tool of this kind needs: the names of Pokémon and places, base stats, and which Pokémon appear where.
